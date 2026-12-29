@@ -1,0 +1,105 @@
+{
+  "appPolicies" : {
+    "eula" : "",
+    "policies" : [
+      {
+        "locale" : "en_US",
+        "policyText" : "",
+        "policyURL" : ""
+      }
+    ]
+  },
+  "identifier" : "7C153E2C",
+  "nonRenewingSubscriptions" : [
+
+  ],
+  "products" : [
+
+  ],
+  "settings" : {
+    "_applicationInternalID" : "0000000000",
+    "_developerTeamID" : "",
+    "_failTransactionsEnabled" : false,
+    "_lastSynchronizedDate" : 0,
+    "_locale" : "en_US",
+    "_storefront" : "USA",
+    "_storeKitErrors" : [
+
+    ]
+  },
+  "subscriptionGroups" : [
+    {
+      "id" : "20600001",
+      "localizations" : [
+        {
+          "description" : "FootyCompare Pro unlocks unlimited comparisons, squads, custom players, insights and exports.",
+          "displayName" : "FootyCompare Pro",
+          "locale" : "en_US"
+        }
+      ],
+      "name" : "pro",
+      "subscriptions" : [
+        {
+          "adHocOffers" : [
+
+          ],
+          "codeOffers" : [
+
+          ],
+          "displayPrice" : "4.99",
+          "familyShareable" : false,
+          "groupNumber" : 1,
+          "internalID" : "20600002",
+          "introductoryOffer" : null,
+          "localizations" : [
+            {
+              "description" : "Unlimited comparisons, squads, custom players and exports. Billed monthly.",
+              "displayName" : "FootyCompare Pro Monthly",
+              "locale" : "en_US"
+            }
+          ],
+          "productID" : "com.kyanomartins.footycomparepro.monthly",
+          "recurringSubscriptionPeriod" : "P1M",
+          "referenceName" : "FootyCompare Pro Monthly",
+          "subscriptionGroupID" : "20600001",
+          "type" : "RecurringSubscription",
+          "winbackOffers" : [
+
+          ]
+        },
+        {
+          "adHocOffers" : [
+
+          ],
+          "codeOffers" : [
+
+          ],
+          "displayPrice" : "29.99",
+          "familyShareable" : false,
+          "groupNumber" : 1,
+          "internalID" : "20600003",
+          "introductoryOffer" : null,
+          "localizations" : [
+            {
+              "description" : "Unlimited comparisons, squads, custom players and exports. Billed yearly.",
+              "displayName" : "FootyCompare Pro Yearly",
+              "locale" : "en_US"
+            }
+          ],
+          "productID" : "com.kyanomartins.footycomparepro.yearly",
+          "recurringSubscriptionPeriod" : "P1Y",
+          "referenceName" : "FootyCompare Pro Yearly",
+          "subscriptionGroupID" : "20600001",
+          "type" : "RecurringSubscription",
+          "winbackOffers" : [
+
+          ]
+        }
+      ]
+    }
+  ],
+  "version" : {
+    "major" : 3,
+    "minor" : 0
+  }
+}

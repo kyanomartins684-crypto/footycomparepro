@@ -1,0 +1,50 @@
+[
+  {
+    "id": "atlantic-premier",
+    "name": "Atlantic Premier Division",
+    "country": "Atlantic Federation",
+    "colorHex": "#0E7AC4",
+    "reputation": 5,
+    "shortDescription": "The top division of the Atlantic Federation — home to the continent's biggest clubs."
+  },
+  {
+    "id": "northern-elite",
+    "name": "Northern Elite League",
+    "country": "Northland",
+    "colorHex": "#C0392B",
+    "reputation": 4,
+    "shortDescription": "A physical, fast-paced competition known for passionate derbies and packed stadiums."
+  },
+  {
+    "id": "iberian-championship",
+    "name": "Iberian Championship",
+    "country": "Iberia",
+    "colorHex": "#8E44AD",
+    "reputation": 4,
+    "shortDescription": "Technical football and possession play define this storied championship."
+  },
+  {
+    "id": "continental-series-a",
+    "name": "Continental Series A",
+    "country": "The Continent",
+    "colorHex": "#D35400",
+    "reputation": 3,
+    "shortDescription": "A competitive, unpredictable league where rising clubs make their names."
+  },
+  {
+    "id": "central-european",
+    "name": "Central European League",
+    "country": "Central Europe",
+    "colorHex": "#2C3E50",
+    "reputation": 3,
+    "shortDescription": "Organized, tactical football from the heart of the continent."
+  },
+  {
+    "id": "coastal-super",
+    "name": "Coastal Super League",
+    "country": "Coastal Union",
+    "colorHex": "#27AE60",
+    "reputation": 4,
+    "shortDescription": "Fast, attacking football played under the sun along the southern coast."
+  }
+]

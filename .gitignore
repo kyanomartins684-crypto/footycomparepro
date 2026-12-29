@@ -1,0 +1,34 @@
+# macOS
+.DS_Store
+
+# Xcode build products and caches
+build/
+DerivedData/
+*.xcuserstate
+xcuserdata/
+*.xcscmblueprint
+*.xccheckout
+*.moved-aside
+*.hmap
+*.ipa
+*.dSYM.zip
+*.dSYM
+
+# Swift Package Manager and command-line builds
+.build/
+.swiftpm/
+*.o
+*.swiftmodule
+*.swiftdoc
+*.swiftsourceinfo
+
+# Screenshots and local logs
+screenshots/
+Screenshots/
+*.log
+
+# Local agent and editor state
+.freebuff/
+.vscode/
+.idea/
+*.xcworkspace/xcuserdata/

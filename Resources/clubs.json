@@ -1,0 +1,137 @@
+[
+  {
+    "id": "praia-city",
+    "name": "Praia City FC",
+    "league": "Atlantic Premier Division",
+    "city": "Praia City",
+    "foundedYear": 1924,
+    "stadiumName": "Estádio da Praia",
+    "colorHex": "#0E7AC4"
+  },
+  {
+    "id": "northbridge-united",
+    "name": "Northbridge United",
+    "league": "Northern Elite League",
+    "city": "Northbridge",
+    "foundedYear": 1898,
+    "stadiumName": "Bridge Park",
+    "colorHex": "#C0392B"
+  },
+  {
+    "id": "port-aurora",
+    "name": "Port Aurora SC",
+    "league": "Iberian Championship",
+    "city": "Port Aurora",
+    "foundedYear": 1911,
+    "stadiumName": "La Marisma",
+    "colorHex": "#8E44AD"
+  },
+  {
+    "id": "kingsford-athletic",
+    "name": "Kingsford Athletic",
+    "league": "Northern Elite League",
+    "city": "Kingsford",
+    "foundedYear": 1904,
+    "stadiumName": "Athletic Ground",
+    "colorHex": "#16A085"
+  },
+  {
+    "id": "rivergate",
+    "name": "Rivergate FC",
+    "league": "Continental Series A",
+    "city": "Rivergate",
+    "foundedYear": 1935,
+    "stadiumName": "The Riverside",
+    "colorHex": "#D35400"
+  },
+  {
+    "id": "silver-coast",
+    "name": "Silver Coast Rangers",
+    "league": "Coastal Super League",
+    "city": "Silver Coast",
+    "foundedYear": 1948,
+    "stadiumName": "Ranger Park",
+    "colorHex": "#27AE60"
+  },
+  {
+    "id": "eastvale-borough",
+    "name": "Eastvale Borough",
+    "league": "Northern Elite League",
+    "city": "Eastvale",
+    "foundedYear": 1909,
+    "stadiumName": "Borough Lane",
+    "colorHex": "#7F8C8D"
+  },
+  {
+    "id": "blue-harbor",
+    "name": "Blue Harbor FC",
+    "league": "Continental Series A",
+    "city": "Blue Harbor",
+    "foundedYear": 1929,
+    "stadiumName": "Harborview Arena",
+    "colorHex": "#2980B9"
+  },
+  {
+    "id": "redmont-wanderers",
+    "name": "Redmont Wanderers",
+    "league": "Atlantic Premier Division",
+    "city": "Redmont",
+    "foundedYear": 1887,
+    "stadiumName": "Wanderers Field",
+    "colorHex": "#E74C3C"
+  },
+  {
+    "id": "alpine-rovers",
+    "name": "Alpine Rovers",
+    "league": "Central European League",
+    "city": "Alpenstadt",
+    "foundedYear": 1921,
+    "stadiumName": "Bergstadion",
+    "colorHex": "#2C3E50"
+  },
+  {
+    "id": "golden-bay",
+    "name": "Golden Bay Athletic",
+    "league": "Coastal Super League",
+    "city": "Golden Bay",
+    "foundedYear": 1955,
+    "stadiumName": "Bayview Stadium",
+    "colorHex": "#F39C12"
+  },
+  {
+    "id": "capital-lions",
+    "name": "Capital Lions FC",
+    "league": "Atlantic Premier Division",
+    "city": "The Capital",
+    "foundedYear": 1901,
+    "stadiumName": "Lion's Den",
+    "colorHex": "#1F618D"
+  },
+  {
+    "id": "vista-maritimo",
+    "name": "Vista Marítimo",
+    "league": "Iberian Championship",
+    "city": "Vista Mar",
+    "foundedYear": 1917,
+    "stadiumName": "Estadio del Mar",
+    "colorHex": "#148F77"
+  },
+  {
+    "id": "meridian-city",
+    "name": "Meridian City",
+    "league": "Central European League",
+    "city": "Meridian",
+    "foundedYear": 1930,
+    "stadiumName": "Zentralpark",
+    "colorHex": "#6C3483"
+  },
+  {
+    "id": "crescent-bay",
+    "name": "Crescent Bay United",
+    "league": "Continental Series A",
+    "city": "Crescent Bay",
+    "foundedYear": 1962,
+    "stadiumName": "Crescent Ground",
+    "colorHex": "#B7950B"
+  }
+]
